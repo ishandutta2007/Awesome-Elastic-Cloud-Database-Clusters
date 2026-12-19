@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Flex Clusters & Serverless](https://mongodb.com)**  
-
-  Elastic, dynamically scaling MongoDB Atlas tier that automatically bursts compute resources to handle unpredictable workloads while maintaining predictable, capped monthly costs.
-
-
-
-- **[Neon](https://neon.tech)**  
-
-  Serverless PostgreSQL platform separating storage and compute to deliver instant auto-scaling, scale-to-zero idle suspension, and copy-on-write database branching in milliseconds.
-
-
-
-- **[PlanetScale](https://planetscale.com)**  
-
-  Cloud-native MySQL platform powered by Vitess offering horizontal sharding, non-blocking schema migrations, read-only regions, and instant database branching.
-
-
-
-- **[Turso](https://turso.tech)**  
-
-  Edge-hosted, multi-tenant SQLite database platform built on open-source `libSQL` supporting instant per-tenant database creation, embedded replicas, and global read replication.
-
-
-
-- **[TiDB Cloud Serverless (PingCAP)](https://pingcap.com)**  
-
-  Elastic, MySQL-compatible distributed HTAP database automatically scaling compute and storage independently from zero to massive analytical and transactional throughput.
-
-
-
-- **[Upstash](https://upstash.com)**  
-
-  Serverless Redis, Kafka, Vector, and QStash data platform engineered specifically for edge and serverless runtimes with per-request pricing, HTTP/REST APIs, and multi-region replication.
-
-
-
-- **[CockroachDB Serverless & Dedicated](https://cockroachlabs.com)**  
-
-  Distributed, survivable SQL database offering elastic Request Unit (RU) auto-scaling, multi-region ACID transactions, and automated shard rebalancing.
-
-
-
-- **[Supabase](https://supabase.com)**  
-
-  Cloud Postgres developer platform bundling auto-scaling compute add-ons, Supavisor connection pooling, read replicas, auth, storage, and real-time subscriptions.
-
-
-
-- **[Fauna](https://fauna.com)**  
-
-  Globally distributed serverless document-relational database delivering strict ACID consistency, multi-region active-active reads/writes, and zero-ops capacity management.
-
-
-
-- **[Amazon DynamoDB](https://amazon.com)**  
-
-  Fully managed serverless NoSQL key-value and document database offering on-demand auto-scaling throughput, single-digit millisecond latency, and multi-region Global Tables.
+| Platform | Description | Starting Paid Tier Pricing | Free Tier Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Amazon DynamoDB](https://amazon.com)** | Fully managed serverless NoSQL key-value and document database offering on-demand auto-scaling throughput, single-digit millisecond latency, and multi-region Global Tables. | On-Demand: $0.125/M RRUs, $0.625/M WRUs; Provisioned: $0.00013/RCU-hr, $0.00065/WCU-hr; $0.25/GB-mo storage | Always-free: 25 GB storage, 25 WCU, 25 RCU, 2.5M Streams reads/mo | ~$2.8T–$3T market cap (Amazon; AWS ~$128.7B annual revenue) |
+| **[MongoDB Atlas Flex Clusters & Serverless](https://mongodb.com)** | Elastic, dynamically scaling MongoDB Atlas tier that automatically bursts compute resources to handle unpredictable workloads while maintaining predictable, capped monthly costs. | Flex: ~$8/mo ($0.011/hr) up to $30/mo cap; Dedicated M10: ~$57/mo ($0.08+/hr) | M0 Free Forever: 512 MB storage, shared vCPU/RAM, 500 connections, 100 ops/sec (pauses after 30 days idle) | ~$20.8B–$27.3B market cap (MongoDB Inc.; $2.46B–$2.50B FY26 revenue) |
+| **[Supabase](https://supabase.com)** | Cloud Postgres developer platform bundling auto-scaling compute add-ons, Supavisor connection pooling, read replicas, auth, storage, and real-time subscriptions. | Pro: $25/mo per org (includes $10 compute credit) | Free Forever: 2 active projects, 500 MB DB, 1 GB file storage, 5 GB egress, 50k MAUs, 500k Edge Function invocations/mo (pauses after 7 days idle) | ~$10.5B valuation ($150M–$395M est. ARR) |
+| **[CockroachDB Serverless & Dedicated](https://cockroachlabs.com)** | Distributed, survivable SQL database offering elastic Request Unit (RU) auto-scaling, multi-region ACID transactions, and automated shard rebalancing. | Basic (Serverless): $0 base + usage; Standard: ~$0.18/hr per provisioned vCPU | Basic Free Tier: 50M Request Units (RUs)/mo, 10 GiB storage, scales to zero | ~$5B valuation (Cockroach Labs; $150M–$160M+ est. revenue) |
+| **[TiDB Cloud Serverless (PingCAP)](https://pingcap.com)** | Elastic, MySQL-compatible distributed HTAP database automatically scaling compute and storage independently from zero to massive analytical and transactional throughput. | Starter (Serverless): ~$0.10/M RUs, ~$0.20/GiB-mo row storage, ~$0.05/GiB-mo columnar storage | Starter Free Tier: up to 5 free instances, 250M RUs/mo, 25 GiB row storage, 25 GiB columnar storage | ~$3B valuation (PingCAP; $340M–$640M+ funding) |
+| **[Neon](https://neon.tech)** | Serverless PostgreSQL platform separating storage and compute to deliver instant auto-scaling, scale-to-zero idle suspension, and copy-on-write database branching in milliseconds. | Launch: $0.106/CU-hr compute, $0.35/GB-mo storage (pay-as-you-go) | Free Forever: 100 projects, 100 CU-hrs/mo, 1 GB storage/project (20 GB total) | $1B (acquired by Databricks; $25M–$46M est. ARR) |
+| **[PlanetScale](https://planetscale.com)** | Cloud-native MySQL & Postgres platform powered by Vitess offering horizontal sharding, non-blocking schema migrations, read-only regions, and instant database branching. | Postgres Single Node: $5/mo (PS-5, 10 GB storage); Postgres HA: $15/mo; Vitess: $39/mo (PS-10) | Discontinued (no free tier or free trial; minimum $5/mo paid plan) | ~$1B est. private valuation ($105M–$185M funding) |
+| **[Turso](https://turso.tech)** | Edge-hosted, multi-tenant SQLite database platform built on open-source `libSQL` supporting instant per-tenant database creation, embedded replicas, and global read replication. | Developer: $4.99/mo (annual billing) | Starter Free Forever: 100 databases, 5 GB total storage | ~$10M–$17M est. valuation prior to Oct 2026 Supabase acquisition (~$3.4M est. ARR) |
+| **[Upstash](https://upstash.com)** | Serverless Redis, Kafka, Vector, and QStash data platform engineered specifically for edge and serverless runtimes with per-request pricing, HTTP/REST APIs, and multi-region replication. | Pay-As-You-Go: $0.20/100k commands, $0.25/GB-mo storage; Fixed: $10/mo (250 MB) | Free Forever: 1 database, 500k commands/mo, 250 MB data, 10 GB bandwidth/mo, 10k commands/sec | $11.9M funding ($1M+ ARR) |
+| **[Fauna](https://fauna.com)** | Globally distributed serverless document-relational database delivering strict ACID consistency, multi-region active-active reads/writes, and zero-ops capacity management. | Historical: $25–$50/mo (Pro) or $150/mo (Startup); managed service shut down May 30, 2025 | Historical Free Tier: 5 databases, 1–5 GB storage, 100k TROs / 50k TWOs / 500k TCOs | $60M funding ($6M–$15M est. ARR; managed cloud sunset May 30, 2025) |
 
 
 
